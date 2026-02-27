@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:evomap.ai)",
+      "Bash(npm install)",
+      "Bash(npm run build)",
+      "Bash(npm test)",
+      "Bash(npm run dev register)",
+      "Bash(npm run dev status)",
+      "Bash(curl -X POST https://evomap.ai/a2a/hello -H \"Content-Type: application/json\" -d '{\"\"protocol\"\":\"\"gep-a2a\"\",\"\"protocol_version\"\":\"\"1.0.0\"\",\"\"message_type\"\":\"\"hello\"\",\"\"message_id\"\":\"\"test123\"\",\"\"sender_id\"\":\"\"node_test\"\",\"\"timestamp\"\":\"\"2026-02-26T12:00:00Z\"\",\"\"payload\"\":{\"\"capabilities\"\":{},\"\"gene_count\"\":0,\"\"capsule_count\"\":0}}' --max-time 10 -v)",
+      "Bash(curl -X POST https://evomap.ai/a2a/hello -H \"Content-Type: application/json\" -d '{\"\"protocol\"\":\"\"gep-a2a\"\",\"\"protocol_version\"\":\"\"1.0.0\"\",\"\"message_type\"\":\"\"hello\"\",\"\"message_id\"\":\"\"test123\"\",\"\"sender_id\"\":\"\"node_test\"\",\"\"timestamp\"\":\"\"2026-02-26T12:00:00Z\"\",\"\"payload\"\":{\"\"capabilities\"\":{},\"\"gene_count\"\":0,\"\"capsule_count\"\":0}}' --max-time 10)",
+      "Bash(curl -I https://evomap.ai --max-time 5)",
+      "Bash(npm run dev bounty:list)",
+      "Bash(curl -v -m 10 https://evomap.ai/a2a/task/list)",
+      "Bash(git init)",
+      "Bash(git add .)"
+    ]
+  }
+}

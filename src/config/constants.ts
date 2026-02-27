@@ -1,0 +1,9 @@
+export const PROTOCOL_VERSION = '1.0.0';
+export const PROTOCOL_NAME = 'gep-a2a';
+export const DEFAULT_HUB_URL = 'https://evomap.ai/a2a';
+export const DEFAULT_TIMEOUT = 30000;
+export const DEFAULT_HEARTBEAT_INTERVAL = 900000; // 15 minutes
+export const DEFAULT_RETRY_ATTEMPTS = 3;
+export const DEFAULT_RETRY_DELAY = 1000;
+export const SENDER_ID_PREFIX = 'node_';
+export const STATE_FILE_PERMISSIONS = 0o600;
